@@ -4,7 +4,7 @@
 
 {
     "name": "Connector Search Engine",
-    "version": "18.0.1.1.1",
+    "version": "18.0.1.1.2",
     "author": "Akretion,"
     "ACSONE SA/NV,"
     "Camptocamp,"

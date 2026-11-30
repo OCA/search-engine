@@ -22,9 +22,9 @@ Available addons
 ----------------
 addon | version | maintainers | summary
 --- | --- | --- | ---
-[connector_elasticsearch](connector_elasticsearch/) | 18.0.1.0.0 |  | Connector For Elasticsearch Search Engine
-[connector_search_engine](connector_search_engine/) | 18.0.1.1.1 |  | Connector Search Engine
-[connector_typesense](connector_typesense/) | 18.0.1.0.0 |  | Connector For Typesense Search Engine
+[connector_elasticsearch](connector_elasticsearch/) | 18.0.1.0.1 |  | Connector For Elasticsearch Search Engine
+[connector_search_engine](connector_search_engine/) | 18.0.1.1.2 |  | Connector Search Engine
+[connector_typesense](connector_typesense/) | 18.0.1.0.1 |  | Connector For Typesense Search Engine
 [search_engine_image_thumbnail](search_engine_image_thumbnail/) | 18.0.1.0.0 | <a href='https://github.com/lmignon'><img src='https://github.com/lmignon.png' width='32' height='32' style='border-radius:50%;' alt='lmignon'/></a> | Generate thumbnails for binded record
 [search_engine_serializer_pydantic](search_engine_serializer_pydantic/) | 18.0.1.0.0 | <a href='https://github.com/lmignon'><img src='https://github.com/lmignon.png' width='32' height='32' style='border-radius:50%;' alt='lmignon'/></a> | Defines base class for pydantic baser serializer
 
